@@ -3,7 +3,9 @@ const cors = require("cors");
 
 const app = express(); // IMPORTANT - THIS WAS MISSING
 
-app.use(cors());
+app.use(cors({
+  origin: "*"
+}));
 app.use(express.json());
 
 // -------------------- CHAT API --------------------
