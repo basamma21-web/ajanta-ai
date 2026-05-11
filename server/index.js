@@ -8,7 +8,7 @@ app.use(express.json());
 
 // -------------------- CHAT API --------------------
 app.post("/chat", (req, res) => {
-  const msg = req.body.message.toLowerCase();
+  const msg = (req.body.message || "").toLowerCase();
 
   if (msg.includes("login") || msg.includes("sign in")) {
   return res.json({
